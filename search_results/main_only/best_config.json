@@ -1,0 +1,13 @@
+{
+  "best_settings": {
+    "reconstruct_x1": {
+      "target": 0.0,
+      "weight": 0.0
+    },
+    "reconstruct_x2": {
+      "target": 0.0,
+      "weight": 0.0
+    }
+  },
+  "best_mean_main_val_loss": 0.3053154990023227
+}
