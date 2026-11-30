@@ -1,0 +1,2 @@
+trial,mean_main_val_loss,std_main_val_loss,seed_count,target:reconstruct_x1,weight:reconstruct_x1,target:reconstruct_x2,weight:reconstruct_x2
+1,0.3053154990023227,0.41846314339124174,3,0.0,0.0,0.0,0.0
